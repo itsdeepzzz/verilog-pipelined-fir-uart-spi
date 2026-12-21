@@ -4,7 +4,6 @@ A Verilog RTL mini-project I built to learn parameterized packet framing, Q1.14 
 
 ## Live Simulation
 - **EDA Playground:** [Open Simulation](https://edaplayground.com/x/TRxG)
-- *(Make sure it stays saved under your linked GitHub/EDA account so it opens cleanly for others.)*
 
 ## Files in This Repo
 - `design.sv`: Contains `fir_pipelined` (4-tap Q1.14 pipelined FIR filter with saturation) and `uart_spi_framer` (wraps 16-bit output into a 32-bit packet: `0xA5` sync, payload, XOR checksum).
